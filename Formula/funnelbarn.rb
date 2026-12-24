@@ -1,16 +1,16 @@
 class Funnelbarn < Formula
   desc "Self-hosted web analytics server"
   homepage "https://github.com/wiebe-xyz/funnelbarn"
-  version "0.6.311"
+  version "0.6.312"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://webwiebe.nl/brew/funnelbarn-darwin-amd64-0.6.311.tar.gz"
-      sha256 "611e66311242aa2daaa2f861f52dc33019afac9d79f40004e2c5b7d6208e951a"
+      url "https://webwiebe.nl/brew/funnelbarn-darwin-amd64-0.6.312.tar.gz"
+      sha256 "af347387110d921de3c49a45580a9820184921638b8ab8fe20a887a4f1359ae0"
     elsif Hardware::CPU.arm?
-      url "https://webwiebe.nl/brew/funnelbarn-darwin-arm64-0.6.311.tar.gz"
-      sha256 "deca931267cb28fdf3a0d8279002b90bbf3183320647fa46990e67973d179c08"
+      url "https://webwiebe.nl/brew/funnelbarn-darwin-arm64-0.6.312.tar.gz"
+      sha256 "a5cbf4bc9d209998c447d603b182304f8539b59b4de297eeb907147ed57e76af"
     end
   end
 
